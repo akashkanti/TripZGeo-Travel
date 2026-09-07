@@ -227,9 +227,9 @@ if (navbarBookBtn) {
             });
         }
 
-        const phoneNumber = "918398941172";
+        const phoneNumber = "918295861172";
 
-        const message = `Hello TripZGeo Travel!
+        const message = `Hello TripzGeo Travel!
 
 I am interested in booking a tour package.
 
@@ -571,7 +571,7 @@ bookButtons.forEach(button => {
 
 
         const message =
-`Hello TripZGeo Travel,
+`Hello TripzGeo Travel,
 
 I am interested in booking the ${packageName} package.
 Please share the complete details, pricing, availability, and inclusions.
@@ -584,7 +584,7 @@ Thank you.`;
 
 
         const whatsappNumber =
-            "918398941172";
+            "918295861172";
 
 
         const whatsappURL =
@@ -837,7 +837,7 @@ internationalButtons.forEach((button) => {
 
 
         const message =
-`Hello TripZGeo Travel,
+`Hello TripzGeo Travel,
 
 I want details about ${packageName} package.
 
@@ -846,7 +846,7 @@ Please share complete itinerary, price and availability.`;
 
 
         const whatsappNumber =
-            "918398941172";
+            "918295861172";
 
 
 
@@ -898,14 +898,14 @@ if (allToursButton) {
 
 
         const message =
-`Hello TripZGeo Travel,
+`Hello TripzGeo Travel,
 
 I want details about all international tour packages.`;
 
 
 
         const whatsappNumber =
-            "918398941172";
+            "918295861172";
 
 
 
@@ -1259,12 +1259,12 @@ if (contactForm) {
 
 
         const whatsappNumber =
-            "918398941172";
+            "918295861172";
 
 
 
         const whatsappMessage =
-`New Travel Inquiry - TripZGeo Travel
+`New Travel Inquiry - TripzGeo Travel
 Name: ${name}
 Phone: ${phone}
 Email: ${email}
