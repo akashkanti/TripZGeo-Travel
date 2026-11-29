@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tripzgeo-travel.vercel.app/sitemap.xml
+Sitemap: https://www.tripzgeo.com/sitemap.xml
