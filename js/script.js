@@ -183,7 +183,7 @@ if (contactBtn) {
 // =======================================
 
 const scriptURL =
-  "https://script.google.com/macros/s/AKfycbwJMtTqVu582pq11WtY2GGWLNfdLYiILWGN3kjCldLyIkyLe-DlBOKKYCkzcYbXPbx1/exec";
+  "https://script.google.com/macros/s/AKfycbwyz_Fqux5CUvygmxUAt9MIX8OjzXtkEmtFntfj_AuB2Zmm47PG7BIJxVnDqyA0YCvjYA/exec";
 
 const tripzForm = document.getElementById("tripzTravelForm");
 
